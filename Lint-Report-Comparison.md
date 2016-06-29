@@ -53,7 +53,8 @@ scss-lint does an excellent job of linting .scss files. Stylelint also has the a
 * failing-test-cases.scss:43 [W] DeclarationOrder: Expected item on line 43 to appear before line 37. Rule sets should be ordered as follows: `@extends`, `@includes` without `@content`, properties, `@includes` with `@content`, nested rule sets
 
 #### stylelint
-* No lint reported. Current style lint rules only check order of properties, they don't account for `@extends`, `@includes` without `@content`, properties, `@includes` with `@content`, nested rule sets
+* 39:5   ✖  Expected "background-color" to come before "color" - declaration-block-properties-order
+* Current stylelint rules only check order of properties, they don't account for `@extends`, `@includes` without `@content`, properties, `@includes` with `@content`, nested rule sets
 
 ### Else Placement
 
