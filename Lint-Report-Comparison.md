@@ -446,36 +446,36 @@ stylelint does not seem to support checking parens space in @includes
 
 ## scss-lint rules stylelint does not have an equivalent rule to report on
 
-### Bem Depth
+### Bem Depth Details
 No lint reported.
 
-### Declaration Order
-No lint reported. Current style lint rules only check order of properties, they don't account for `@extends`, `@includes` without `@content`, properties, `@includes` with `@content`, nested rule sets
+### Declaration Order Details
+Alphabetical property order lint is reported. Current stylelint rules only check order of properties, they don't account for `@extends`, `@includes` without `@content`, properties, `@includes` with `@content`, nested rule sets
 
-### Else Placement
+### Else Placement Details
 No lint reported. There is a custom plugin in the [18F stylelint-rules project](https://github.com/18F/stylelint-rules/tree/master/src/plugins/else-placement) which could possibly be used here.
 
-### Private Naming Convention
+### Private Naming Convention Details
 No lint reported. Stylelint doesn't seem to have a way to check if a private variable is used/not used in the file it is defined in.
 
-### Property Spelling
+### Property Spelling Details
 No Lint reported. stylelint doesn't seem to have a first class rule for property spelling
 Could possibly use [stylelint-property-unknown](https://github.com/timothyneiljohnson/stylelint-property-unknown) or [stylelint-known-property](https://github.com/betit/stylelint-known-property)
 
-### Space After Comma
+### Space After Comma Details
 Stylelint does not detect issues with commas witin a mixin
 
-### Space After Variable Colon
+### Space After Variable Colon Details
 stylelint does not currently support this
 [Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/51)
 
-### Space After Variable Name
+### Space After Variable Name Details
 stylelint does not currently support this
 [Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/52)
 
-### Space Around Operator
+### Space Around Operator Details
 stylelint has function-calc-no-unspaced-operator but stylelint does not currently support checking the space around operator inside of scss specific code
 [Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/20)
 
-### Space Between Parens
+### Space Between Parens Details
 stylelint does not seem to support checking parens space in @includes
