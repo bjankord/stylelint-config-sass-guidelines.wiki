@@ -55,9 +55,9 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 * failing-test-cases.scss:4 [W] BangFormat: ! should be preceded by a space, and should not be followed by a space
 
 #### stylelint
-* 3:14  ✖  Expected single space before "!" - declaration-bang-space-before
-* 4:25  ✖  Unexpected whitespace after "!" - declaration-bang-space-after
-* 4:25  ✖  Expected single space before "!" - declaration-bang-space-before
+* 3:25  ✖  Unexpected whitespace after "!" - declaration-bang-space-after
+* 3:25  ✖  Expected single space before "!" - declaration-bang-space-before
+* 4:14  ✖  Expected single space before "!" - declaration-bang-space-before
 
 ### Bem Depth
 
@@ -94,7 +94,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 ### Declaration Order
 
 #### scss-lint
-* failing-test-cases.scss:43 [W] DeclarationOrder: Expected item on line 43 to appear before line 37. Rule sets should be ordered as follows: `@extends`, `@includes` without `@content`, properties, `@includes` with `@content`, nested rule sets
+* failing-test-cases.scss:44 [W] DeclarationOrder: Expected item on line 43 to appear before line 37. Rule sets should be ordered as follows: `@extends`, `@includes` without `@content`, properties, `@includes` with `@content`, nested rule sets
 
 #### stylelint
 * 39:5   ✖  Expected "background-color" to come before "color" - declaration-block-properties-order
@@ -103,7 +103,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 ### Else Placement
 
 #### scss-lint
-* failing-test-cases.scss:54 [W] ElsePlacement: @else should be placed on same line as previous curly brace
+* failing-test-cases.scss:55 [W] ElsePlacement: @else should be placed on same line as previous curly brace
 
 #### stylelint
 * No lint reported. There is a custom plugin in the [18F stylelint-rules project](https://github.com/18F/stylelint-rules/tree/master/src/plugins/else-placement) which could possibly be used here.
@@ -111,103 +111,103 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 ### Empty Line Between Blocks
 
 #### scss-lint
-* failing-test-cases.scss:63 [W] EmptyLineBetweenBlocks: Rule declaration should be preceded by an empty line
-* failing-test-cases.scss:66 [W] EmptyLineBetweenBlocks: Rule declaration should be followed by an empty line
+* failing-test-cases.scss:64 [W] EmptyLineBetweenBlocks: Rule declaration should be preceded by an empty line
+* failing-test-cases.scss:67 [W] EmptyLineBetweenBlocks: Rule declaration should be followed by an empty line
 
 #### stylelint
-* 63:3   ✖  Expected empty line before nested rule - rule-nested-empty-line-before
-* 67:1   ✖  Expected empty line before non-nested rule - rule-non-nested-empty-line-before
+* 64:3   ✖  Expected empty line before nested rule - rule-nested-empty-line-before
+* 68:1   ✖  Expected empty line before non-nested rule - rule-non-nested-empty-line-before
 
 ### Empty Rule
 
 #### scss-lint
-* failing-test-cases.scss:72 [W] EmptyRule: Empty rule
+* failing-test-cases.scss:73 [W] EmptyRule: Empty rule
 
 #### stylelint
-* 72:6   ✖  Unexpected empty block - block-no-empty
+* 73:6   ✖  Unexpected empty block - block-no-empty
 
 ### Final New line
 
 #### scss-lint
-* failing-test-cases.scss:336 [W] FinalNewline: Files should end with a trailing newline
+* failing-test-cases.scss:332 [W] FinalNewline: Files should end with a trailing newline
 
 #### stylelint
-* 336:1   ✖  Unexpected missing newline at end of file - no-missing-eof-newline
+* 332:1   ✖  Unexpected missing newline at end of file - no-missing-eof-newline
 
 ### Hex Length
 
 #### scss-lint
-* failing-test-cases.scss:77 [W] HexLength: Color `#ff22ee` should be written as `#f2e`
+* failing-test-cases.scss:78 [W] HexLength: Color `#ff22ee` should be written as `#f2e`
 
 #### stylelint
-* 77:10  ✖  Expected "#ff22ee" to be "#f2e" - color-hex-length
+* 78:10  ✖  Expected "#ff22ee" to be "#f2e" - color-hex-length
 
 ### Hex Notation
 
 #### scss-lint
-* failing-test-cases.scss:82 [W] HexNotation: Color `#F00` should be written as `#f00`
+* failing-test-cases.scss:83 [W] HexNotation: Color `#F00` should be written as `#f00`
 
 #### stylelint
-* 82:10  ✖  Expected "#F00" to be "#f00" - color-hex-case
+* 83:10  ✖  Expected "#F00" to be "#f00" - color-hex-case
 
 ### Hex Validation
 
 #### scss-lint
-* failing-test-cases.scss:87 [W] HexValidation: Colors must have either three or six digits: `#ab`
+* failing-test-cases.scss:88 [W] HexValidation: Colors must have either three or six digits: `#ab`
 
 #### stylelint
-* 87:15  ✖  Unexpected invalid hex color "#ab" - color-no-invalid-hex
+* 88:15  ✖  Unexpected invalid hex color "#ab" - color-no-invalid-hex
 
 ### Id Selector
 
 #### scss-lint
-* failing-test-cases.scss:91 [W] IdSelector: Avoid using id selectors
+* failing-test-cases.scss:92 [W] IdSelector: Avoid using id selectors
 
 #### stylelint
-* 91:1   ✖  Unexpected id selector - selector-no-id
+* 92:1   ✖  Unexpected id selector - selector-no-id
 
 ### Import Path
 
 #### scss-lint
-* failing-test-cases.scss:96 [W] ImportPath: Imported partial `foo/_bar.scss` should be written as `foo/bar`
-* failing-test-cases.scss:97 [W] ImportPath: Imported partial `_bar.scss` should be written as `bar`
-* failing-test-cases.scss:98 [W] ImportPath: Imported partial `_bar` should be written as `bar`
-* failing-test-cases.scss:99 [W] ImportPath: Imported partial `bar.scss` should be written as `bar`
+* failing-test-cases.scss:97 [W] ImportPath: Imported partial `foo/_bar.scss` should be written as `foo/bar`
+* failing-test-cases.scss:98 [W] ImportPath: Imported partial `_bar.scss` should be written as `bar`
+* failing-test-cases.scss:99 [W] ImportPath: Imported partial `_bar` should be written as `bar`
+* failing-test-cases.scss:100 [W] ImportPath: Imported partial `bar.scss` should be written as `bar`
 
 #### stylelint
-* 96:1   ✖  Unexpected leading underscore in imported partial name - scss/at-import-no-partial-leading-underscore
-* 96:19  ✖  Unexpected extension ".scss" in imported partial name - scss/at-import-partial-extension-blacklist
 * 97:1   ✖  Unexpected leading underscore in imported partial name - scss/at-import-no-partial-leading-underscore
-* 97:15  ✖  Unexpected extension ".scss" in imported partial name - scss/at-import-partial-extension-blacklist
+* 97:19  ✖  Unexpected extension ".scss" in imported partial name - scss/at-import-partial-extension-blacklist
 * 98:1   ✖  Unexpected leading underscore in imported partial name - scss/at-import-no-partial-leading-underscore
-* 99:14  ✖  Unexpected extension ".scss" in imported partial name - scss/at-import-partial-extension-blacklist
+* 98:15  ✖  Unexpected extension ".scss" in imported partial name - scss/at-import-partial-extension-blacklist
+* 99:1   ✖  Unexpected leading underscore in imported partial name - scss/at-import-no-partial-leading-underscore
+* 100:14  ✖  Unexpected extension ".scss" in imported partial name - scss/at-import-partial-extension-blacklist
 
 ### Indentation
 
 #### scss-lint
-* failing-test-cases.scss:103 [W] Indentation: Line should be indented 2 spaces, but was indented 4 spaces
+* failing-test-cases.scss:104 [W] Indentation: Line should be indented 2 spaces, but was indented 4 spaces
 
 #### stylelint
-* 103:5   ✖  Expected indentation of 2 spaces - indentation
+* 104:5   ✖  Expected indentation of 2 spaces - indentation
 
 ### Leading Zero
 
 #### scss-lint
-* failing-test-cases.scss:109 [W] LeadingZero: `.5` should be written with a leading zero as `0.5`
+* failing-test-cases.scss:110 [W] LeadingZero: `.5` should be written with a leading zero as `0.5`
 
 #### stylelint
-* 109:10  ✖  Expected a leading zero - number-leading-zero
+* 110:10  ✖  Expected a leading zero - number-leading-zero
 
 ### Name Format
 
 #### scss-lint
-* failing-test-cases.scss:115 [W] NameFormat: Name of function `calculationFunction` should be written in all lowercase letters with hyphens instead of underscores
-* failing-test-cases.scss:119 [W] NameFormat: Name of mixin `myMixin` should be written in all lowercase letters with hyphens instead of underscores
+* failing-test-cases.scss:116 [W] NameFormat: Name of function `calculationFunction` should be written in all lowercase letters with hyphens instead of underscores
+* failing-test-cases.scss:120 [W] NameFormat: Name of mixin `myMixin` should be written in all lowercase letters with hyphens instead of underscores
 * failing-test-cases.scss:124 [W] NameFormat: Name of variable `myVar` should be written in all lowercase letters with hyphens instead of underscores
 
 #### stylelint
-* 115:1   ✖  Expected @function name to match specified pattern - scss/at-function-pattern
-* 119:1   ✖  Expected @mixin name to match specified pattern - scss/at-mixin-pattern
+* 116:1   ✖  Expected @function name to match specified pattern - scss/at-function-pattern
+* 120:1   ✖  Expected @mixin name to match specified pattern - scss/at-mixin-pattern
 * 124:1   ✖  Expected $ variable name to match specified pattern - scss/dollar-variable-pattern
 
 ### Nesting Depth
@@ -216,8 +216,8 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 * failing-test-cases.scss:132 [W] NestingDepth: Nesting should be no greater than 1, but was 2
 
 #### stylelint
-* 134:5   ✖  Expected nesting depth to be no more than 1 - max-nesting-depth
-* 135:7   ✖  Expected nesting depth to be no more than 1 - max-nesting-depth
+* 133:5   ✖  Expected nesting depth to be no more than 1 - max-nesting-depth
+* 134:7   ✖  Expected nesting depth to be no more than 1 - max-nesting-depth
 
 ### Placeholder In Extend
 
@@ -379,6 +379,14 @@ stylelint does not currently support this
 stylelint has function-calc-no-unspaced-operator but stylelint does not currently support checking the space around operator inside of scss specific code
 [Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/20)
 
+### scss-lint
+No lint reported.
+
+### stylelint
+* 251:17  ✖  Expected an operator before sign "+" - function-calc-no-unspaced-operator
+* 252:21  ✖  Expected single space before "+" operator - function-calc-no-unspaced-operator
+* 252:21  ✖  Expected single space after "+" operator - function-calc-no-unspaced-operator
+
 ### Space Before Brace
 
 stylelint does not seem to support a rule similar to scss-lint's allow_single_line_padding
@@ -434,58 +442,57 @@ stylelint does not seem to support checking parens space in @includes
 
 #### scss-lint
 * failing-test-cases.scss:290 [W] TrailingZero: `0.500` should be written without a trailing zero as `0.50`
-* failing-test-cases.scss:296 [W] TrailingZero: `1.0` should be written without a trailing zero as `1`
+* failing-test-cases.scss:295 [W] TrailingZero: `1.0` should be written without a trailing zero as `1`
 
 #### stylelint
 * 290:15  ✖  Unexpected trailing zero(s) - number-no-trailing-zeros
-* 296:13  ✖  Unexpected trailing zero(s) - number-no-trailing-zeros
+* 295:13  ✖  Unexpected trailing zero(s) - number-no-trailing-zeros
 
 ### UnnecessaryMantissa
 
 #### scss-lint
-* failing-test-cases.scss:296 [W] UnnecessaryMantissa: `1.0em` should be written without the mantissa as `1em`
+* failing-test-cases.scss:295 [W] UnnecessaryMantissa: `1.0em` should be written without the mantissa as `1em`
 
 #### stylelint
-* 296:13  ✖  Unexpected trailing zero(s) - number-no-trailing-zeros
+* 295:13  ✖  Unexpected trailing zero(s) - number-no-trailing-zeros
 
 ### Unnecessary Parent Reference
 
 #### scss-lint
-* failing-test-cases.scss:301 [W] UnnecessaryParentReference: Unnecessary parent selector (&)
+* failing-test-cases.scss:300 [W] UnnecessaryParentReference: Unnecessary parent selector (&)
 
 #### stylelint
-* 301:3   ✖  Unnecessary nesting selector (&) - scss/selector-no-redundant-nesting-selector
+* 300:3   ✖  Unnecessary nesting selector (&) - scss/selector-no-redundant-nesting-selector
 
 ### Url Quotes
 
 #### scss-lint
-* failing-test-cases.scss:308 [W] UrlQuotes: URLs should be enclosed in quotes
+* failing-test-cases.scss:307 [W] UrlQuotes: URLs should be enclosed in quotes
 
 #### stylelint
-* 308:19  ✖  Expected quotes around url argument - function-url-quotes
+* 307:19  ✖  Expected quotes around url argument - function-url-quotes
 
 ### Vendor Prefixes
 
 #### scss-lint
-* failing-test-cases.scss:312 [W] VendorPrefix: Avoid vendor prefixes.
-* failing-test-cases.scss:318 [W] VendorPrefix: Avoid vendor prefixes.
-* failing-test-cases.scss:323 [W] VendorPrefix: Avoid vendor prefixes.
-* failing-test-cases.scss:327 [W] VendorPrefix: Avoid vendor prefixes.
+* failing-test-cases.scss:311 [W] VendorPrefix: Avoid vendor prefixes.
+* failing-test-cases.scss:317 [W] VendorPrefix: Avoid vendor prefixes.
+* failing-test-cases.scss:322 [W] VendorPrefix: Avoid vendor prefixes.
+* failing-test-cases.scss:326 [W] VendorPrefix: Avoid vendor prefixes.
 
 #### stylelint
-* 312:1   ✖  Unexpected vendor-prefixed at-rule "@-webkit-keyframes" - at-rule-no-vendor-prefix
-* 318:3   ✖  Unexpected vendor-prefix "::-moz-placeholder" - selector-no-vendor-prefix
-* 323:3   ✖  Unexpected vendor-prefix "-webkit-transition" - property-no-vendor-prefix
-* 327:12  ✖  Unexpected vendor-prefix "-webkit-flex" - value-no-vendor-prefix
-
+* 311:1   ✖  Unexpected vendor-prefixed at-rule "@-webkit-keyframes" - at-rule-no-vendor-prefix
+* 317:3   ✖  Unexpected vendor-prefix "::-moz-placeholder" - selector-no-vendor-prefix
+* 322:3   ✖  Unexpected vendor-prefix "-webkit-transition" - property-no-vendor-prefix
+* 326:12  ✖  Unexpected vendor-prefix "-webkit-flex" - value-no-vendor-prefix
 
 ### Zero Unit
 
 #### scss-lint
-* failing-test-cases.scss:332 [W] ZeroUnit: `0px` should be written without units as `0`
+* failing-test-cases.scss:331 [W] ZeroUnit: `0px` should be written without units as `0`
 
 #### stylelint
-* 332:12  ✖  Unexpected unit - length-zero-no-unit
+* 331:12  ✖  Unexpected unit - length-zero-no-unit
 
 ====
 
