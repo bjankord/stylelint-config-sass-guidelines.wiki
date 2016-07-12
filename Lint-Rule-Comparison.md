@@ -1,3 +1,5 @@
+This is a comparison of scss-lint rules recommended by Sass Guidelines with similar stylelint rules and not a direct comparison of scss-lint rules with stylelint rules. scss-lint does an excellent job of linting .scss files. Stylelint also has the ability to lint .scss files and with the help of stylelint-scss, it can match a lot of the linter rules from scss-lint.
+
 | scss-lint rule used in Sass Guidelines | Equivalent lint rules in stylelint |
 | --------------------------- | ----------------------- |
 | **[BangFormat][]** *enabled*<br>**`space_before_bang`**<br>`true`<br><br>**`space_after_bang`**<br>`false` | **[declaration-bang-space-before][] / [declaration-bang-space-after][]**<br>**`declaration-bang-space-before`**<br>`always`<br><br>**`declaration-bang-space-after`**<br>`never` |
