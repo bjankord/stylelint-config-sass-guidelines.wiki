@@ -4,7 +4,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | --------------------------- | ----------------------- |
 | **[BangFormat][]** *enabled*<br>**`space_before_bang`**<br>`true`<br><br>**`space_after_bang`**<br>`false` | **[declaration-bang-space-before][] / [declaration-bang-space-after][]**<br>**`declaration-bang-space-before`**<br>`always`<br><br>**`declaration-bang-space-after`**<br>`never` |
 | **[BemDepth][]** *enabled*<br>**`max_elements`** <br>*`1`* | - |
-| **[BorderZero][]** *enabled*<br>**`convention`**<br>`zero` | **[property-value-blacklist][]**<br> `"/^border/": ["none"]` |
+| **[BorderZero][]** *enabled*<br>**`convention`**<br>`zero` | **[declaration-property-value-blacklist][]**<br> `"/^border/": ["none"]` |
 | **[ColorKeyword][]** *enabled* | **[color-named][]** `never` |
 | **[DebugStatement][]** *enabled*<br> | **[at-rule-blacklist][]** `["debug"]` |
 | **[DeclarationOrder][]** *enabled*<br><br><br><br><br><br> | **[declaration-block-properties-order][]**<br>`alphabetical`<br><br>*Current stylelint rules only check order of properties, they don't account for @extends, @includes without @content, properties, @includes with @content, nested rule sets* |
@@ -121,7 +121,7 @@ table-cell-padding-->
 [color-named]: https://github.com/stylelint/stylelint/blob/master/src/rules/color-named/README.md
 [at-rule-blacklist]: https://github.com/stylelint/stylelint/blob/master/src/rules/at-rule-blacklist/README.md
 [declaration-use-variable]: https://github.com/sh-waqar/stylelint-declaration-use-variable
-[property-value-blacklist]: https://github.com/stylelint/stylelint/blob/master/src/rules/property-value-blacklist/README.md
+[declaration-property-value-blacklist]: https://github.com/stylelint/stylelint/blob/master/src/rules/declaration-property-value-blacklist/README.md
 [scss/at-extend-no-missing-placeholder]: https://github.com/kristerkari/stylelint-scss/blob/master/src/rules/at-extend-no-missing-placeholder/README.md
 [property-unknown]: https://github.com/timothyneiljohnson/stylelint-property-unknown
 [stylelint-scss]: https://github.com/kristerkari/stylelint-scss
