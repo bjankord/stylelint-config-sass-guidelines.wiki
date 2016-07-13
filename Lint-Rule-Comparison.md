@@ -30,7 +30,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | **[SelectorDepth][]** *enabled*<br>**`max_depth`**<br>`3` | - |
 | **[SelectorFormat][]** *enabled*<br>**`convention`**<br>`hyphenated_lowercase`<br><br>**`class_convention`**<br>`^(?:u|is|has)\-[a-z][a-zA-Z0-9]*$|^(?!u|is|has)[a-zA-Z][a-zA-Z0-9]*(?:\-[a-z][a-zA-Z0-9]*)?(?:\-\-[a-z][a-zA-Z0-9]*)?$`<br><br><br><br><br> | **[selector-class-pattern][]**<br><br><br><br>`^(?:u|is|has)\-[a-z][a-zA-Z0-9]*$|^(?!u|is|has)[a-zA-Z][a-zA-Z0-9]*(?:\-[a-z][a-zA-Z0-9]*)?(?:\-\-[a-z][a-zA-Z0-9]*)?$`<br><br>**Plugin: [stylelint-scss][stylelint-scss]**<br>**[scss/percent-placeholder-pattern][]**<br>`^[a-z]+([a-z0-9-]+[a-z0-9]+)?$` |
 | **[Shorthand][]** *enabled*<br> | **[shorthand-property-no-redundant-values][]** `true` |
-| **[SingleLinePerProperty][]** *enabled*<br>**`allow_single_line_rule_sets`**<br>`false` | **[declaration-block-semicolon-newline-after][]**<br><br>`always`<br>**[declaration-block-single-line-max-declarations]**<br><br>`1` |
+| **[SingleLinePerProperty][]** *enabled*<br>**`allow_single_line_rule_sets`**<br>`false`<br><br> | **[declaration-block-semicolon-newline-after][]**<br>`always`<br>**[declaration-block-single-line-max-declarations]**<br>`1` |
 | **[SingleLinePerSelector][]** *enabled*<br> | **[selector-list-comma-newline-after][]** `always` |
 | **[SpaceAfterComma][]** *enabled* | **[function-comma-space-after][]**<br>`always-single-line` |
 | **[SpaceAfterPropertyColon][]** *enabled*<br>**`style`**<br>`one_space` | **[declaration-colon-space-after][]**<br><br>`always-single-line` |
