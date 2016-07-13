@@ -376,16 +376,13 @@ stylelint does not currently support this
 [Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/52)
 
 ### Space Around Operator
-stylelint has function-calc-no-unspaced-operator but stylelint does not currently support checking the space around operator inside of scss specific code
-[Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/20)
 
 ### scss-lint
-No lint reported.
+failing-test-cases.scss:251 [W] SpaceAroundOperator: `5px+5px` should be written with a single space on each side of the operator: `5px + 5px`
+failing-test-cases.scss:252 [W] SpaceAroundOperator: `5px   +   5px` should be written with a single space on each side of the operator: `5px + 5px`
 
 ### stylelint
-* 251:17  ✖  Expected an operator before sign "+" - function-calc-no-unspaced-operator
-* 252:21  ✖  Expected single space before "+" operator - function-calc-no-unspaced-operator
-* 252:21  ✖  Expected single space after "+" operator - function-calc-no-unspaced-operator
+No lint reported.
 
 ### Space Before Brace
 
