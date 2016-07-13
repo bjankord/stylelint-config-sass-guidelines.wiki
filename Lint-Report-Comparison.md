@@ -378,8 +378,8 @@ stylelint does not currently support this
 ### Space Around Operator
 
 ### scss-lint
-failing-test-cases.scss:251 [W] SpaceAroundOperator: `5px+5px` should be written with a single space on each side of the operator: `5px + 5px`
-failing-test-cases.scss:252 [W] SpaceAroundOperator: `5px   +   5px` should be written with a single space on each side of the operator: `5px + 5px`
+* failing-test-cases.scss:251 [W] SpaceAroundOperator: `5px+5px` should be written with a single space on each side of the operator: `5px + 5px`
+* failing-test-cases.scss:252 [W] SpaceAroundOperator: `5px   +   5px` should be written with a single space on each side of the operator: `5px + 5px`
 
 ### stylelint
 No lint reported.
