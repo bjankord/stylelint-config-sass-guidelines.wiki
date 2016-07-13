@@ -41,7 +41,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | **[SpaceBeforeBrace][]** *enabled*<br>**`allow_single_line_padding`**<br>`true`<br><br>**`style`**<br>`space` | **[block-opening-brace-space-before][]**<br>-<br><br><br><br><br> `always` |
 | **[SpaceBetweenParens][]** *enabled*<br>**`spaces`**<br> `0` | **[function-parentheses-space-inside][]**<br><br>`never` |
 | **[StringQuotes][]** *enabled*<br>**`style`**<br>`single_quotes` | **[string-quotes][]**<br><br>`single` |
-| **[TrailingSemicolon][]** *enabled*<br> | **[declaration-block-trailing-semicolon][]** `always` |
+| **[TrailingSemicolon][]** *enabled*<br><br> | **[declaration-block-trailing-semicolon][]** `always`<br>**[declaration-block-semicolon-space-before][]** `never` |
 | **[TrailingZero][]** *enabled*<br> | **[number-no-trailing-zeros][]** `true` |
 | **[UnnecessaryMantissa][]** *enabled*<br> | **[number-no-trailing-zeros][]** `true` |
 | **[UnnecessaryParentReference][]** *enabled*<br><br> | **Plugin: [stylelint-scss][selector-no-redundant-nesting-selector]**<br>**[selector-no-redundant-nesting-selector][]** `true` |
@@ -169,6 +169,7 @@ table-cell-padding-->
 [function-parentheses-space-inside]: https://github.com/stylelint/stylelint/blob/master/src/rules/function-parentheses-space-inside/README.md
 [string-quotes]: https://github.com/stylelint/stylelint/blob/master/src/rules/string-quotes/README.md
 [declaration-block-trailing-semicolon]: https://github.com/stylelint/stylelint/blob/master/src/rules/declaration-block-trailing-semicolon/README.md
+[declaration-block-semicolon-space-before]: https://github.com/stylelint/stylelint/blob/master/src/rules/declaration-block-semicolon-space-before/README.md
 [no-eol-whitespace]: https://github.com/stylelint/stylelint/blob/master/src/rules/no-eol-whitespace/README.md
 [number-no-trailing-zeros]: https://github.com/stylelint/stylelint/blob/master/src/rules/number-no-trailing-zeros/README.md
 [function-url-quotes]: https://github.com/stylelint/stylelint/blob/master/src/rules/function-url-quotes/README.md
