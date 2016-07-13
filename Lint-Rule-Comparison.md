@@ -38,7 +38,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | **[SpaceAfterVariableColon][]** *enabled*<br>**`style`**<br>`at_least_one_space` | - |
 | **[SpaceAfterVariableName][]** *enabled*| - |
 | **[SpaceAroundOperator][]** *enabled*<br>**`style`**<br>`one_space` | - |
-| **[SpaceBeforeBrace][]** *enabled*<br>**`allow_single_line_padding`**<br>`true`<br><br>**`style`**<br>`space` | **[block-opening-brace-space-before][]**<br>-<br><br><br>**block-opening-brace-space-before** <br> `always` |
+| **[SpaceBeforeBrace][]** *enabled*<br>**`allow_single_line_padding`**<br>`true`<br><br>**`style`**<br>`space` | **[block-opening-brace-space-before][]**<br>-<br><br><br><br><br> `always` |
 | **[SpaceBetweenParens][]** *enabled*<br>**`spaces`**<br> `0` | **[function-parentheses-space-inside][]**<br><br>`never` |
 | **[StringQuotes][]** *enabled*<br>**`style`**<br>`single_quotes` | **[string-quotes][]**<br><br>`single` |
 | **[TrailingSemicolon][]** *enabled*<br> | **[declaration-block-trailing-semicolon][]** `always` |
