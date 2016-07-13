@@ -25,7 +25,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | **[PlaceholderInExtend][]** *enabled*<br> | **Plugin: [stylelint-scss][stylelint-scss]**<br>**[scss/at-extend-no-missing-placeholder][]**<br>`true` |
 | **[PrivateNamingConvention][]** *enabled*<br>**`prefix`**<br>`_` | - |
 | **[PropertySpelling][]** *enabled*<br> **`extra_properties`**<br>`[]` | - <br><br> |
-| **[PseudoElement][]** *enabled*<br> | **[selector-pseudo-element-colon-notation][]** `double` |
+| **[PseudoElement][]** *enabled*<br><br> | **[selector-pseudo-element-colon-notation][]** `double`<br>**[selector-pseudo-element-no-unknown][]** `true` |
 | **[QualifyingElement][]** *enabled*<br>**`allow_element_with_attribute`**<br>`false`<br><br>**`allow_element_with_class`**<br>`false`<br><br>**`allow_element_with_id`**<br>`false` | **[selector-no-qualifying-type][]** `true`<br><br><br><br><br><br><br><br><br> |
 | **[SelectorDepth][]** *enabled*<br>**`max_depth`**<br>`3` | - |
 | **[SelectorFormat][]** *enabled*<br>**`convention`**<br>`hyphenated_lowercase`<br><br>**`class_convention`**<br>`^(?:u|is|has)\-[a-z][a-zA-Z0-9]*$|^(?!u|is|has)[a-zA-Z][a-zA-Z0-9]*(?:\-[a-z][a-zA-Z0-9]*)?(?:\-\-[a-z][a-zA-Z0-9]*)?$`<br><br><br><br><br> | **[selector-class-pattern][]**<br><br><br><br>`^(?:u|is|has)\-[a-z][a-zA-Z0-9]*$|^(?!u|is|has)[a-zA-Z][a-zA-Z0-9]*(?:\-[a-z][a-zA-Z0-9]*)?(?:\-\-[a-z][a-zA-Z0-9]*)?$`<br><br>**Plugin: [stylelint-scss][stylelint-scss]**<br>**[scss/percent-placeholder-pattern][]**<br>`^[a-z]+([a-z0-9-]+[a-z0-9]+)?$` |
@@ -154,6 +154,7 @@ table-cell-padding-->
 [unit-whitelist]: https://github.com/stylelint/stylelint/blob/master/src/rules/unit-whitelist/README.md
 [declaration-property-unit-whitelist]: https://github.com/stylelint/stylelint/blob/master/src/rules/declaration-property-unit-whitelist/README.md
 [selector-pseudo-element-colon-notation]: https://github.com/stylelint/stylelint/blob/master/src/rules/selector-pseudo-element-colon-notation/README.md
+[selector-pseudo-element-no-unknown]: https://github.com/stylelint/stylelint/blob/master/src/rules/selector-pseudo-element-no-unknown/README.md
 [selector-no-qualifying-type]: https://github.com/stylelint/stylelint/blob/master/src/rules/selector-no-qualifying-type/README.md
 [selector-class-pattern]: https://github.com/stylelint/stylelint/blob/master/src/rules/selector-class-pattern/README.md
 [selector-id-pattern]: https://github.com/stylelint/stylelint/blob/master/src/rules/selector-id-pattern/README.md
