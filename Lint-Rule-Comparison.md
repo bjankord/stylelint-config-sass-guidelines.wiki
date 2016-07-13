@@ -47,7 +47,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | **[UnnecessaryParentReference][]** *enabled*<br><br> | **Plugin: [stylelint-scss][selector-no-redundant-nesting-selector]**<br>**[selector-no-redundant-nesting-selector][]** `true` |
 | **[UrlQuotes][]** *enabled*<br> | **[function-url-quotes][]** `always`|
 | **[VendorPrefix][]** *enabled*<br><br><br><br><br>**`identifier_list`**<br>`base`| **[property-no-vendor-prefix][]** `true` <br> **[selector-no-vendor-prefix][]** `true` <br>**[media-feature-name-no-vendor-prefix][]** `true` <br>**[at-rule-no-vendor-prefix][]** `true` <br>**[value-no-vendor-prefix][]** `true`<br><br><br> |
-| **[ZeroUnit][]** *enabled*<br> | **[number-zero-length-no-unit][]** `true` | 
+| **[ZeroUnit][]** *enabled*<br> | **[length-zero-no-unit][]** `true` | 
 
 <!--lint enable maximum-line-length no-html table-pipe-alignment
 table-cell-padding-->
@@ -176,4 +176,4 @@ table-cell-padding-->
 [media-feature-name-no-vendor-prefix]: https://github.com/stylelint/stylelint/blob/master/src/rules/media-feature-name-no-vendor-prefix/README.md
 [at-rule-no-vendor-prefix]: https://github.com/stylelint/stylelint/blob/master/src/rules/at-rule-no-vendor-prefix/README.md
 [value-no-vendor-prefix]: https://github.com/stylelint/stylelint/blob/master/src/rules/value-no-vendor-prefix/README.md
-[number-zero-length-no-unit]: https://github.com/stylelint/stylelint/blob/master/src/rules/number-zero-length-no-unit/README.md
+[length-zero-no-unit]: https://github.com/stylelint/stylelint/blob/master/src/rules/length-zero-no-unit/README.md
