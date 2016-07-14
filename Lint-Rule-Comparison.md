@@ -12,7 +12,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | **[ElsePlacement][]** *enabled*<br>**`style`**<br>`same_line` | - |
 | **[EmptyLineBetweenBlocks][]** *enabled*<br>**`ignore_single_line_blocks`**<br>`true`<br><br><br><br><br><br><br> | **[rule-nested-empty-line-before][]** / **[rule-non-nested-empty-line-before][]**<br>`always-multi-line`<br><br>**`except`**<br>`first-nested`<br><br>**`ignore`**<br>`after-comment` |
 | **[EmptyRule][]** *enabled* | **[block-no-empty][]** `true` |
-| **[FinalNewline][]** *enabled*<br>**`present`**<br>`true` | **[no-missing-eof-newline][]** <br><br>`true`<br> |
+| **[FinalNewline][]** *enabled*<br>**`present`**<br>`true` | **[no-missing-end-of-source-newline][]** <br><br>`true`<br> |
 | **[HexLength][]** *enabled*<br>**`style`**<br>`short` | **[color-hex-length][]**<br><br>`short` |
 | **[HexNotation][]** *enabled*<br>**`style`**<br>`lowercase` | **[color-hex-case][]**<br><br>`lower` |
 | **[HexValidation][]** *enabled*<br> | **[color-no-invalid-hex][]** `true` |
@@ -134,7 +134,7 @@ table-cell-padding-->
 [rule-nested-empty-line-before]: https://github.com/stylelint/stylelint/blob/master/src/rules/rule-nested-empty-line-before/README.md
 [rule-non-nested-empty-line-before]: https://github.com/stylelint/stylelint/blob/master/src/rules/rule-non-nested-empty-line-before/README.md
 [block-no-empty]: https://github.com/stylelint/stylelint/blob/master/src/rules/block-no-empty/README.md
-[no-missing-eof-newline]: https://github.com/stylelint/stylelint/blob/master/src/rules/no-missing-eof-newline/README.md
+[no-missing-end-of-source-newline]: https://github.com/stylelint/stylelint/blob/master/src/rules/no-missing-end-of-source-newline/README.md
 [color-hex-length]: https://github.com/stylelint/stylelint/blob/master/src/rules/color-hex-length/README.md
 [color-hex-case]: https://github.com/stylelint/stylelint/blob/master/src/rules/color-hex-case/README.md
 [color-no-invalid-hex]: https://github.com/stylelint/stylelint/blob/master/src/rules/color-no-invalid-hex/README.md
