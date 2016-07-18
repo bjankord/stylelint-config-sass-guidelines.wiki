@@ -24,7 +24,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | **[NestingDepth][]** *enabled*<br>**`max_depth`**<br>`number` `1` | **[max-nesting-depth][]**<br><br>`1` |
 | **[PlaceholderInExtend][]** *enabled*<br> | **Plugin: [stylelint-scss][stylelint-scss]**<br>**[scss/at-extend-no-missing-placeholder][]**<br>`true` |
 | **[PrivateNamingConvention][]** *enabled*<br>**`prefix`**<br>`_` | - |
-| **[PropertySpelling][]** *enabled*<br> **`extra_properties`**<br>`[]` | **[property-no-unknown][]** <br> |
+| **[PropertySpelling][]** *enabled*<br> **`extra_properties`**<br>`[]` | **[property-no-unknown][]** <br> **`ignoreProperties`**<br>`[]` |
 | **[PseudoElement][]** *enabled*<br><br> | **[selector-pseudo-element-colon-notation][]** `double`<br>**[selector-pseudo-element-no-unknown][]** `true` |
 | **[QualifyingElement][]** *enabled*<br>**`allow_element_with_attribute`**<br>`false`<br><br>**`allow_element_with_class`**<br>`false`<br><br>**`allow_element_with_id`**<br>`false` | **[selector-no-qualifying-type][]** `true`<br><br><br><br><br><br><br><br><br> |
 | **[SelectorDepth][]** *enabled*<br>**`max_depth`**<br>`3` | **[selector-max-compound-selectors][]**<br><br>`3` |
