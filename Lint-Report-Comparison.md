@@ -507,10 +507,6 @@ No lint reported. There is a custom plugin in the [18F stylelint-rules project](
 ### Private Naming Convention Details
 No lint reported. Stylelint doesn't seem to have a way to check if a private variable is used/not used in the file it is defined in.
 
-### Property Spelling Details
-No Lint reported. stylelint doesn't seem to have a first class rule for property spelling
-Could possibly use [stylelint-property-unknown](https://github.com/timothyneiljohnson/stylelint-property-unknown) or [stylelint-known-property](https://github.com/betit/stylelint-known-property)
-
 ### Space After Comma Details
 Stylelint does not detect issues with commas witin a mixin
 
