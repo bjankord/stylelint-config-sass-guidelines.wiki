@@ -239,10 +239,13 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 
 #### scss-lint
 * failing-test-cases.scss:159 [W] PropertySpelling: Unknown property diplay
+* failing-test-cases.scss:349 [W] PropertySpelling: Unknown property diplay
+* failing-test-cases.scss:350 [W] PropertySpelling: Unknown property heigth
 
 #### stylelint
-No Lint reported. stylelint doesn't seem to have a first class rule for property spelling
-Could possibly use [stylelint-property-unknown](https://github.com/timothyneiljohnson/stylelint-property-unknown) or [stylelint-known-property](https://github.com/betit/stylelint-known-property)
+* 159:3   ✖  Unexpected unknown property "diplay"                                            property-no-unknown
+* 349:3   ✖  Unexpected unknown property "diplay"                                            property-no-unknown
+* 350:3   ✖  Unexpected unknown property "heigth"                                            property-no-unknown
 
 ### Pseudo Element
 
