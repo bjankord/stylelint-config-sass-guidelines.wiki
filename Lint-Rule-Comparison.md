@@ -32,7 +32,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | **[Shorthand][]** *enabled*<br> | **[shorthand-property-no-redundant-values][]** `true` |
 | **[SingleLinePerProperty][]** *enabled*<br>**`allow_single_line_rule_sets`**<br>`false`<br><br> | **[declaration-block-semicolon-newline-after][]**<br>`always`<br>**[declaration-block-single-line-max-declarations]**<br>`1` |
 | **[SingleLinePerSelector][]** *enabled*<br> | **[selector-list-comma-newline-after][]** `always` |
-| **[SpaceAfterComma][]** *enabled* | **[function-comma-space-after][]**<br>`always-single-line` |
+| **[SpaceAfterComma][]** *enabled*<br><br> | **[function-comma-space-after][]**<br>`always-single-line`<br>*Stylelint does not detect issues with commas within a mixin* |
 | **[SpaceAfterPropertyColon][]** *enabled*<br>**`style`**<br>`one_space` | **[declaration-colon-space-after][]**<br><br>`always-single-line` |
 | **[SpaceAfterPropertyName][]** *enabled*<br> | **[declaration-colon-space-before][]** `never` |
 | **[SpaceAfterVariableColon][]** *enabled*<br>**`style`**<br>`at_least_one_space` | - |
