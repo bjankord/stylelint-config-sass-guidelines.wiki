@@ -35,9 +35,9 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | **[SpaceAfterComma][]** *enabled*<br><br><br><br> | **[function-comma-space-after][]**<br>`always-single-line`<br>*Stylelint does not detect issues with commas within a mixin* |
 | **[SpaceAfterPropertyColon][]** *enabled*<br>**`style`**<br>`one_space` | **[declaration-colon-space-after][]**<br><br>`always-single-line` |
 | **[SpaceAfterPropertyName][]** *enabled*<br> | **[declaration-colon-space-before][]** `never` |
-| **[SpaceAfterVariableColon][]** *enabled*<br>**`style`**<br>`at_least_one_space` | - |
-| **[SpaceAfterVariableName][]** *enabled*| - |
-| **[SpaceAroundOperator][]** *enabled*<br>**`style`**<br>`one_space` | - |
+| **[SpaceAfterVariableColon][]** *enabled*<br>**`style`**<br>`at_least_one_space` | - <br> stylelint does not currently support this.<br>[Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/51) |
+| **[SpaceAfterVariableName][]** *enabled*| - <br> stylelint does not currently support this<br>[Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/52)|
+| **[SpaceAroundOperator][]** *enabled*<br>**`style`**<br>`one_space`<br><br><br> | - <br> stylelint has function-calc-no-unspaced-operator but stylelint does not currently support checking the space around operator inside of scss specific code<br>[Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/20) |
 | **[SpaceBeforeBrace][]** *enabled*<br>**`allow_single_line_padding`**<br>`true`<br><br>**`style`**<br>`space` | **[block-opening-brace-space-before][]**<br>-<br><br><br><br><br> `always` |
 | **[SpaceBetweenParens][]** *enabled*<br>**`spaces`**<br> `0` | **[function-parentheses-space-inside][]**<br><br>`never` |
 | **[StringQuotes][]** *enabled*<br>**`style`**<br>`single_quotes` | **[string-quotes][]**<br><br>`single` |
