@@ -35,8 +35,8 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | **[SpaceAfterComma][]** *enabled*<br><br><br><br> | **[function-comma-space-after][]**<br>`always-single-line`<br>*Stylelint does not detect issues with commas within a mixin* |
 | **[SpaceAfterPropertyColon][]** *enabled*<br>**`style`**<br>`one_space` | **[declaration-colon-space-after][]**<br><br>`always-single-line` |
 | **[SpaceAfterPropertyName][]** *enabled*<br> | **[declaration-colon-space-before][]** `never` |
-| **[SpaceAfterVariableColon][]** *enabled*<br>**`style`**<br>`at_least_one_space` | - <br> stylelint does not currently support this.<br>[Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/51) |
-| **[SpaceAfterVariableName][]** *enabled*| - <br> stylelint does not currently support this<br>[Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/52)|
+| **[SpaceAfterVariableColon][]** *enabled*<br>**`style`**<br>`at_least_one_space` | **Plugin: [stylelint-scss][stylelint-scss]**<br>**[scss/dollar-variable-colon-space-after][]** `always`<br><br> |
+| **[SpaceAfterVariableName][]** *enabled*| **Plugin: [stylelint-scss][stylelint-scss]**<br>**[scss/dollar-variable-colon-space-before][]** `never`|
 | **[SpaceAroundOperator][]** *enabled*<br>**`style`**<br>`one_space`<br><br><br> | - <br> stylelint has function-calc-no-unspaced-operator but stylelint does not currently support checking the space around operator inside of scss specific code<br>[Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/20) |
 | **[SpaceBeforeBrace][]** *enabled*<br>**`allow_single_line_padding`**<br>`true`<br><br>**`style`**<br>`space` | **[block-opening-brace-space-before][]**<br>-<br><br><br><br><br> `always` |
 | **[SpaceBetweenParens][]** *enabled*<br>**`spaces`**<br> `0` | **[function-parentheses-space-inside][]**<br><br>`never` |
@@ -143,6 +143,8 @@ table-cell-padding-->
 [stylelint-indentation]: https://github.com/stylelint/stylelint/blob/master/src/rules/indentation/README.md
 [scss/at-function-pattern]: https://github.com/kristerkari/stylelint-scss/blob/master/src/rules/at-function-pattern/README.md
 [scss/at-mixin-pattern]: https://github.com/kristerkari/stylelint-scss/blob/master/src/rules/at-mixin-pattern/README.md
+[scss/dollar-variable-colon-space-after]: https://github.com/kristerkari/stylelint-scss/blob/master/src/rules/dollar-variable-colon-space-after/README.md
+[scss/dollar-variable-colon-space-before]: https://github.com/kristerkari/stylelint-scss/blob/master/src/rules/dollar-variable-colon-space-before/README.md
 [scss/dollar-variable-pattern]: https://github.com/kristerkari/stylelint-scss/blob/master/src/rules/dollar-variable-pattern/README.md
 [number-leading-zero]: https://github.com/stylelint/stylelint/blob/master/src/rules/number-leading-zero/README.md
 [no-duplicate-selectors]: https://github.com/stylelint/stylelint/blob/master/src/rules/no-duplicate-selectors/README.md
