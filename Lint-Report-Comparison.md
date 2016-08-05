@@ -366,8 +366,7 @@ Stylelint does not detect issues with commas in a mixin
 * failing-test-cases.scss:243 [W] SpaceAfterVariableColon: Colon after variable should be followed by at least one space
 
 #### stylelint
-stylelint does not currently support this
-[Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/51)
+* 243:25  ✖  Expected single space after ":" scss/dollar-variable-colon-space-after
 
 ### Space After Variable Name
 
@@ -375,8 +374,7 @@ stylelint does not currently support this
 * failing-test-cases.scss:247 [W] SpaceAfterVariableName: Variable names should be followed immediately by a colon
 
 #### stylelint
-stylelint does not currently support this
-[Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/52)
+* 247:25  ✖  Unexpected whitespace before ":" scss/dollar-variable-colon-space-before
 
 ### Space Around Operator
 
@@ -512,14 +510,6 @@ No lint reported. Stylelint doesn't seem to have a way to check if a private var
 
 ### Space After Comma Details
 Stylelint does not detect issues with commas witin a mixin
-
-### Space After Variable Colon Details
-stylelint does not currently support this
-[Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/51)
-
-### Space After Variable Name Details
-stylelint does not currently support this
-[Issue logged with stylelint-scss](https://github.com/kristerkari/stylelint-scss/issues/52)
 
 ### Space Around Operator Details
 stylelint has function-calc-no-unspaced-operator but stylelint does not currently support checking the space around operator inside of scss specific code
