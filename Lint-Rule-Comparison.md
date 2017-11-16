@@ -7,43 +7,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | **[BorderZero][]** *enabled*<br>**`convention`**<br>`zero` | **[declaration-property-value-blacklist][]**<br> `"/^border/": ["none"]` |
 | **[ColorKeyword][]** *enabled* | **[color-named][]** `never` |
 | **[DebugStatement][]** *enabled*<br> | **[at-rule-blacklist][]** `["debug"]` |
-| **[DeclarationOrder][]** *enabled*<br><br><br><br><br><br> | **[declaration-block-properties-order][]**<br>`alphabetical`<br><br> **Plugin: [stylelint-order][stylelint-order]**<br>**[order/order][]**<br>
-<pre>[
-  [
-    "custom-properties",
-    "dollar-variables",
-    {
-      "type": "at-rule",
-      "name": "extend"
-    },
-    {
-      "type": "at-rule",
-      "name": "include",
-      "hasBlock": false
-    },
-    "declarations",
-    {
-      "type": "at-rule",
-      "hasBlock": true
-    },
-    {
-      "type": "at-rule",
-      "name": "include",
-      "hasBlock": true
-    },
-    {
-      "type": "rule",
-      "selector": "/^&:\\w/"
-    },
-    {
-      "type": "rule",
-      "selector": "/^&::\\w/"
-    },
-    "rules"
-  ]
-]
-</pre>
-|
+| **[DeclarationOrder][]** *enabled*<br><br><br><br><br><br> | **[declaration-block-properties-order][]**<br>`alphabetical`<br><br> **Plugin: [stylelint-order][stylelint-order]**<br>**[order/order][]**<br>[Example](https://github.com/bjankord/stylelint-config-sass-guidelines/blob/master/src/.stylelintrc.json#L34-L67)|
 | **[DisableLinterReason][]** *enabled*<br> | **[stylelint-disable-reason][]** `always-before` |
 | **[ElsePlacement][]** *enabled*<br>**`style`**<br>`same_line` | - |
 | **[EmptyLineBetweenBlocks][]** *enabled*<br>**`ignore_single_line_blocks`**<br>`true`<br><br><br><br><br><br><br> | **[rule-nested-empty-line-before][]** / **[rule-non-nested-empty-line-before][]**<br>`always-multi-line`<br><br>**`except`**<br>`first-nested`<br><br>**`ignore`**<br>`after-comment` |
