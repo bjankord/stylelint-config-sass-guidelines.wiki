@@ -8,40 +8,41 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | **[ColorKeyword][]** *enabled* | **[color-named][]** `never` |
 | **[DebugStatement][]** *enabled*<br> | **[at-rule-blacklist][]** `["debug"]` |
 | **[DeclarationOrder][]** *enabled*<br><br><br><br><br><br> | **[declaration-block-properties-order][]**<br>`alphabetical`<br><br> **Plugin: [stylelint-order][stylelint-order]**<br>**[order/order][]**<br>
-`[`
-`  [`
-`    "custom-properties",`
-`    "dollar-variables",`
-`    {`
-`      "type": "at-rule",`
-`      "name": "extend"`
-`    },`
-`    {`
-`      "type": "at-rule",`
-`      "name": "include",`
-`      "hasBlock": false`
-`    },`
-`    "declarations",`
-`    {`
-`      "type": "at-rule",`
-`      "hasBlock": true`
-`    },`
-`    {`
-`      "type": "at-rule",`
-`      "name": "include",`
-`      "hasBlock": true`
-`    },`
-`    {`
-`      "type": "rule",`
-`      "selector": "/^&:\\w/"`
-`    },`
-`    {`
-`      "type": "rule",`
-`      "selector": "/^&::\\w/"`
-`    },`
-`    "rules"`
-`  ]`
-`]`
+<pre>[
+  [
+    "custom-properties",
+    "dollar-variables",
+    {
+      "type": "at-rule",
+      "name": "extend"
+    },
+    {
+      "type": "at-rule",
+      "name": "include",
+      "hasBlock": false
+    },
+    "declarations",
+    {
+      "type": "at-rule",
+      "hasBlock": true
+    },
+    {
+      "type": "at-rule",
+      "name": "include",
+      "hasBlock": true
+    },
+    {
+      "type": "rule",
+      "selector": "/^&:\\w/"
+    },
+    {
+      "type": "rule",
+      "selector": "/^&::\\w/"
+    },
+    "rules"
+  ]
+]
+</pre>
 |
 | **[DisableLinterReason][]** *enabled*<br> | **[stylelint-disable-reason][]** `always-before` |
 | **[ElsePlacement][]** *enabled*<br>**`style`**<br>`same_line` | - |
