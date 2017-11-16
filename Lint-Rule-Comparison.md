@@ -43,8 +43,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
     "rules"
   ]
 ]
-```
-|
+```|
 | **[DisableLinterReason][]** *enabled*<br> | **[stylelint-disable-reason][]** `always-before` |
 | **[ElsePlacement][]** *enabled*<br>**`style`**<br>`same_line` | - |
 | **[EmptyLineBetweenBlocks][]** *enabled*<br>**`ignore_single_line_blocks`**<br>`true`<br><br><br><br><br><br><br> | **[rule-nested-empty-line-before][]** / **[rule-non-nested-empty-line-before][]**<br>`always-multi-line`<br><br>**`except`**<br>`first-nested`<br><br>**`ignore`**<br>`after-comment` |
