@@ -9,7 +9,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 * [Debug Statement](https://github.com/bjankord/stylelint-config-sass-guidelines/wiki/Lint-Report-Comparison#debug-statement)
 * [Declaration Order](https://github.com/bjankord/stylelint-config-sass-guidelines/wiki/Lint-Report-Comparison#declaration-order)
 * [Else Placement](https://github.com/bjankord/stylelint-config-sass-guidelines/wiki/Lint-Report-Comparison#else-placement)
-* [Empty Line Between Blocks](https://github.com/bjankord/stylelint-config-sass-guidelines/wiki/Lint-Report-Comparison#empty line-between-blocks)
+* [Empty Line Between Blocks](https://github.com/bjankord/stylelint-config-sass-guidelines/wiki/Lint-Report-Comparison#empty-line-between-blocks)
 * [Empty Rule](https://github.com/bjankord/stylelint-config-sass-guidelines/wiki/Lint-Report-Comparison#empty-rule)
 * [Final New line](https://github.com/bjankord/stylelint-config-sass-guidelines/wiki/Lint-Report-Comparison#final-new-line)
 * [Hex Length](https://github.com/bjankord/stylelint-config-sass-guidelines/wiki/Lint-Report-Comparison#hex-length)
