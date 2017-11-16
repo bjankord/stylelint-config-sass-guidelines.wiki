@@ -51,7 +51,8 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 <strong><a href="https://github.com/brigade/scss-lint/blob/master/lib/scss_lint/linter/README.md#declarationorder">DeclarationOrder</a></strong> <em>enabled</em><br><br><br><br><br><br>
 </td>
 <td>
-<strong><a href="https://github.com/stylelint/stylelint/blob/master/src/rules/declaration-block-properties-order/README.md">declaration-block-properties-order</a></strong><br><code>alphabetical</code><br><br> <strong>Plugin: [stylelint-order][stylelint-order]</strong><br><strong>[order/order][]</strong><br>
+<strong><a href="https://github.com/stylelint/stylelint/blob/master/src/rules/declaration-block-properties-order/README.md">declaration-block-properties-order</a></strong><br><code>alphabetical</code><br><br> <strong>Plugin: <a href="https://github.com/hudochenkov/stylelint-order">stylelint-order</a></strong><br><a href="https://github.com/hudochenkov/stylelint-order/blob/master/rules/order/README.md">order/order</a></strong>
+<br>
 <pre>
 [
   [
