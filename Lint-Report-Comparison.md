@@ -98,7 +98,9 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 
 #### stylelint
 * 39:5   ✖  Expected "background-color" to come before "color" - declaration-block-properties-order
-* Current stylelint rules only check order of properties, they don't account for `@extends`, `@includes` without `@content`, properties, `@includes` with `@content`, nested rule sets
+* 42:3   ✖  Expected declaration to come before rule                                        order/order
+* 43:3   ✖  Expected blockless @include to come before declaration                          order/order
+* 44:3   ✖  Expected @extend to come before blockless @include                              order/order
 
 ### Else Placement
 
