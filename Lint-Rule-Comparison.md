@@ -7,7 +7,7 @@ This is a comparison of scss-lint rules recommended by Sass Guidelines with simi
 | **[BorderZero][]** *enabled*<br>**`convention`**<br>`zero` | **[declaration-property-value-blacklist][]**<br> `"/^border/": ["none"]` |
 | **[ColorKeyword][]** *enabled* | **[color-named][]** `never` |
 | **[DebugStatement][]** *enabled*<br> | **[at-rule-blacklist][]** `["debug"]` |
-| **[DeclarationOrder][]** *enabled*<br><br><br><br><br><br> | **[declaration-block-properties-order][]**<br>`alphabetical`<br><br>*Current stylelint rules only check order of properties, they don't account for @extends, @includes without @content, properties, @includes with @content, nested rule sets* |
+| **[DeclarationOrder][]** *enabled*<br><br><br><br><br><br> | **[declaration-block-properties-order][]**<br>`alphabetical`|
 | **[DisableLinterReason][]** *enabled*<br> | **[stylelint-disable-reason][]** `always-before` |
 | **[ElsePlacement][]** *enabled*<br>**`style`**<br>`same_line` | - |
 | **[EmptyLineBetweenBlocks][]** *enabled*<br>**`ignore_single_line_blocks`**<br>`true`<br><br><br><br><br><br><br> | **[rule-nested-empty-line-before][]** / **[rule-non-nested-empty-line-before][]**<br>`always-multi-line`<br><br>**`except`**<br>`first-nested`<br><br>**`ignore`**<br>`after-comment` |
